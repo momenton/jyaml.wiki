@@ -25,4 +25,5 @@ gradlew buildJmx --args="--i input.yaml"
 ```
 
 Step 4: Dive deeper
+
 Check out [samples](https://github.com/momenton/jyaml/tree/master/samples/basic) or [yaml configuration](https://github.com/momenton/jyaml/wiki/Test-Elements).
