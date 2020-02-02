@@ -61,7 +61,7 @@ JSONPathAssertion:
 | name | String | Assertion name
 | enabled |  String | Assertion description
 | comment |  String | Is assertion enabled?
-| fileName|  String | Script fi;le (overrides script)
+| fileName|  String | Script file (overrides script)
 | parameters|  String | Parameters passed to script
 | scriptLanguage|  String |  Script langauge (groovy \| java \| javascript \| jexl \| jexl2 \| js \| nashorn)
 | cacheKey|  Boolean | cache compiled script if available
@@ -79,6 +79,38 @@ JSR223Assertion:
     cacheKey: true 
     script:  def(){}
 ```
+
+
+## ResponseAssertion
+### Properties
+| Properties      | Type | Description   |
+|:-------- |:---- | :-------------  | 
+| name | String | Assertion name
+| enabled |  String | Assertion description
+| comment |  String | Is assertion enabled?
+| assumeSuccess | Boolean | Ignore status
+| useOr  | Boolean | Use OR for pattern matching rules
+| useNot  | Boolean | Use NOT for pattern matching rules
+| matchingRule |  String | Pattern matching rule Contains \| Matches \| Equals \| Substring
+| fieldTest |  String | Field to Test textresponse \| responsecode
+| testStrings | List | List of patterns to test
+
+### Sample Usage 
+```
+ResponseAssertion:
+    name: assertion
+    enabled: false
+    comment: sample assertion
+    fileName: test
+    parameters: ABC
+    scriptLanguage: groovy 
+    cacheKey: true 
+    script:  def(){}
+```
+
+
+
+
 
 
 
