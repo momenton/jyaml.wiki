@@ -104,8 +104,8 @@ ResponseAssertion:
     assumeSuccess: true
     useOr: true
     useNot: true 
-    matchingRule: ${match}
-    fieldTest: ${test}
+    matchingRule: equals
+    fieldTest: responsecode
     testStrings:
     - 200
 ```
