@@ -54,4 +54,32 @@ JSONPathAssertion:
     isRegEx: true
 ```
 
+## JSR223Assertion
+### Properties
+| Properties      | Type | Description   |
+|:-------- |:---- | :-------------  | 
+| name | String | Assertion name
+| enabled |  String | Assertion description
+| comment |  String | Is assertion enabled?
+| fileName|  String | Script fi;le (overrides script)
+| parameters|  String | Parameters passed to script
+| scriptLanguage|  String |  Script langauge (groovy|java|javascript|jexl|jexl2|js|nashorn)
+| cacheKey|  Boolean | cache compiled script if available
+| script|  String | script
+
+### Sample Usage 
+```
+JSR223Assertion:
+    name: assertion
+    enabled: false
+    comment: sample assertion
+    fileName: test
+    parameters: ABC
+    scriptLanguage: groovy 
+    cacheKey: true 
+    script:  def(){}
+```
+
+
+
 
