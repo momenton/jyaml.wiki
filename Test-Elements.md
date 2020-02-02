@@ -101,11 +101,13 @@ ResponseAssertion:
     name: assertion
     enabled: false
     comment: sample assertion
-    fileName: test
-    parameters: ABC
-    scriptLanguage: groovy 
-    cacheKey: true 
-    script:  def(){}
+    assumeSuccess: true
+    useOr: true
+    useNot: true 
+    matchingRule: ${match}
+    fieldTest: ${test}
+    testStrings:
+    - 200
 ```
 
 
