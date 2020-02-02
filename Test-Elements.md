@@ -63,7 +63,7 @@ JSONPathAssertion:
 | comment |  String | Is assertion enabled?
 | fileName|  String | Script fi;le (overrides script)
 | parameters|  String | Parameters passed to script
-| scriptLanguage|  String |  Script langauge (groovy|java|javascript|jexl|jexl2|js|nashorn)
+| scriptLanguage|  String |  Script langauge (groovy \| java \| javascript \| jexl \| jexl2 \| js \| nashorn)
 | cacheKey|  Boolean | cache compiled script if available
 | script|  String | script
 
