@@ -26,4 +26,32 @@ TestPlan:
     - Version: 0.1
 ```
 
+## JSONPathAssertion
+### Properties
+| Properties      | Type | Description   |
+|:-------- |:---- | :-------------  | 
+| name | String | Assertion name
+| enabled |  String | Assertion description
+| comment |  String | Is assertion enabled?
+| jsonPath |  String | Assert JSON Path exists
+| expectedValue |  String | Expected value
+| jsonValidation | Boolean | Additionally assert value
+| expectNull |  Boolean | Expect null
+| invert |  Boolean | Invert assertion ( will fail if conditions met)
+| isRegEx |   Boolean | Match as regular expression
+
+### Sample Usage 
+```
+JSONPathAssertion:
+    name: assertion
+    enabled: false
+    comment: sample json path assertion
+    jsonPath: test
+    expectedValue: ABC
+    jsonValidation: true 
+    expectNull: true 
+    invert: true 
+    isRegEx: true
+```
+
 
