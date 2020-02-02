@@ -1,5 +1,4 @@
-The following page describes the list of available test elements and their properties that can are supported by Jyaml as well as example an example YAML fragment.
-
+The following page describes the list of available test elements and their properties that are supported by Jyaml. An example YAML fragment is also presented to show usage of the test element.
 
 ## TestPlan
 ### Properties
