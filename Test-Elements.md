@@ -26,6 +26,7 @@ TestPlan:
     - Version: 0.1
 ```
 
+# Assertions
 ## JSONPathAssertion
 ### Properties
 | Properties      | Type | Description   |
@@ -80,7 +81,6 @@ JSR223Assertion:
     script:  def(){}
 ```
 
-
 ## ResponseAssertion
 ### Properties
 | Properties      | Type | Description   |
@@ -111,7 +111,48 @@ ResponseAssertion:
 ```
 
 
+# Configuration
+## JDBCDataSource
+### Properties
+| Properties      | Type | Description   |
+|:-------- |:---- | :-------------  | 
+| name | String | Test element name
+| enabled |  String | Test element description
+| comment |  String | Is element enabled?
+| autoCommit| Boolean | Auto commit
+| checkQuery|  String | Validation query
+|    dbUrl|  String | Database URL
+|    connectionAge|  Integer | 
+|   password|  String | Password
+|    driver|  String |
+|    keepAlive| Boolean | 
+|    poolMax |  Integer | max number of connections
+|    timeout|  Integer |
+|    transactionIsolation|  String |
+|    trimInterval |  Integer | 
+|    dataSource|  String |
+|    userName|  String | Username
 
+### Sample Usage 
+```
+JDBCDataSource:
+    name: Data source 
+    enabled: false
+    comment: Sample data source
+    autoCommit: true
+    checkQuery: SELECT 1
+    dbUrl: jdbcdriver
+    connectionAge: 12
+    password: dummy
+    driver: sqlserver
+    keepAlive: true
+    poolMax: 100
+    timeout: 10
+    transactionIsolation: default
+    trimInterval: 100
+    dataSource: data
+    userName: test
+```
 
 
 
