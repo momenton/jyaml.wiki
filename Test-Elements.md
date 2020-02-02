@@ -1,6 +1,8 @@
+The following page describes the list of available test elements and their properties that can are supported by Jyaml as well as example an example YAML fragment.
 
-### TestPlan
- 
+
+## TestPlan
+### Properties
 | Properties      | Type | Description   |
 |:-------- |:---- | :-------------  | 
 | name     | String | Test plan name  |
@@ -11,7 +13,7 @@
 | serialized | Boolean | Run thread groups consecutively i.e. one at a time | 
 | UserVariables| List | User defined variables  |
 
-Sample 
+### Sample Usage 
 ```
 TestPlan:
   name: Test PLan
