@@ -9,7 +9,7 @@ cd jyaml
 ```
 _Step 2: Create config_
 
-Create an input.yaml file:
+Create an helloworld.yaml file:
 ```
 TestPlan:
   name: Hello World!
@@ -19,11 +19,11 @@ TestPlan:
 ```
 _Step 3: Build JMeter script_
 
-Build input.jmx script:
+Build helloworld.jmx script:
 ```
-gradlew buildJmx --args="--i input.yaml"
+gradlew buildJmx --args="--i helloworld.yaml"
 ```
 
-Step 4: Dive deeper
+_Step 4: Dive deeper_
 
 Check out [samples](https://github.com/momenton/jyaml/tree/master/samples/basic) or [yaml configuration](https://github.com/momenton/jyaml/wiki/Test-Elements).
