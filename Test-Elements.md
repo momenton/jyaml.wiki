@@ -109,49 +109,35 @@ ResponseAssertion:
     testStrings:
     - 200
 ```
-
-
-# Configuration
-## JDBCDataSource
+ 
+## CounterConfig
 ### Properties
 | Properties      | Type | Description   |
 |:-------- |:---- | :-------------  | 
-| name | String | Test element name
-| enabled |  String | Test element description
-| comment |  String | Is element enabled?
-| autoCommit| Boolean | Auto commit
-| checkQuery|  String | Validation query
-|    dbUrl|  String | Database URL
-|    connectionAge|  Integer | 
-|   password|  String | Password
-|    driver|  String |
-|    keepAlive| Boolean | 
-|    poolMax |  Integer | max number of connections
-|    timeout|  Integer |
-|    transactionIsolation|  String |
-|    trimInterval |  Integer | 
-|    dataSource|  String |
-|    userName|  String | Username
+| name | String | Counter name |
+| enabled |  String | counter description |
+| comment |  String | Is counter enabled? |
+| start| Integer | Starting value |
+|  end | Integer | Ending value |
+|  incr | Integer | Increment |
+|  format | String | Number format |
+|  referenceName | String | Reference Name
+ | perUser | Boolean | Track counter independently for each user |
+ | resetOnThreadGroupIteration | Boolean | Reset counter on each thread group iteration |
 
 ### Sample Usage 
 ```
-JDBCDataSource:
-    name: Data source 
-    enabled: false
-    comment: Sample data source
-    autoCommit: true
-    checkQuery: SELECT 1
-    dbUrl: jdbcdriver
-    connectionAge: 12
-    password: dummy
-    driver: sqlserver
-    keepAlive: true
-    poolMax: 100
-    timeout: 10
-    transactionIsolation: default
-    trimInterval: 100
-    dataSource: data
-    userName: test
+CounterConfig:
+  name: config
+  enabled: false
+  comment: sample counter config
+  start: 0
+  end: 1
+  incr: 1
+  format: "##"
+  referenceName: A
+  perUser: true
+  resetOnThreadGroupIteration: true
 ```
 
 
